@@ -1,0 +1,8 @@
+# Local secret values
+*.tfvars
+*.tfvars.json
+
+# Terraform state and downloaded provider binaries
+.terraform/
+*.tfstate
+*.tfstate.backup
