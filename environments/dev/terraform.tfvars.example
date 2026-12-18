@@ -1,0 +1,9 @@
+# PVE Configuration
+pve_endpoint  = "YOUR_PROXMOX_PUBLIC_ENDPOINT"
+pve_username  = "root@pam"
+pve_password  = "YOUR_PVE_PASSWORD"
+pve_node_name = "YOUR_NODE_NAME"
+
+# SSH configuration
+pve_ssh_address = "SSH_ADDRESS_USUALLY_SAME_AS_ENDPOINT"
+pve_ssh_username = "USERNAME_TO_SSH"

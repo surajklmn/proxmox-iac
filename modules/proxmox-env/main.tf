@@ -1,6 +1,7 @@
 resource "proxmox_sdn_zone_simple" "env_zone1"{
 id = "devzone1"
 dhcp = "dnsmasq"
+ipam = "pve"
 }
 
 resource "proxmox_sdn_vnet" "env_vnet1"{
@@ -42,6 +43,7 @@ resource "proxmox_virtual_environment_vm" "create_vm"{
   node_name = var.pve_node_name
   started = true # Setting this true boots the VM automatically after creation
   depends_on = [proxmox_sdn_applier.apply] # Makes terraform wait until the SDN changes are actually applied in proxmox before starting the VM
+  stop_on_destroy = true
   cpu {
     cores = 2
   }
